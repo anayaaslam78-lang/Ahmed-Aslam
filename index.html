@@ -1,12 +1,10 @@
-AI EXAM COACH-Ahmed Aslam — "index.html"
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>AI EXAM COACH</title>
+  <title>AI EXAM COACH - Ahmed Aslam</title>
 
   <style>
     * {
@@ -46,13 +44,9 @@ AI EXAM COACH-Ahmed Aslam — "index.html"
       font-weight: 600;
     }
 
-    nav a:hover {
-      color: #315efb;
-    }
-
     .hero {
       text-align: center;
-      padding: 90px 20px 70px;
+      padding: 80px 20px 60px;
       background: linear-gradient(135deg, #eef3ff, #ffffff);
     }
 
@@ -84,36 +78,77 @@ AI EXAM COACH-Ahmed Aslam — "index.html"
       line-height: 1.6;
     }
 
-    .buttons {
-      margin-top: 32px;
+    .student-name {
+      margin-top: 25px;
+      font-size: 20px;
+      font-weight: bold;
     }
 
-    .btn {
-      display: inline-block;
+    .coach {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 30px 20px;
+    }
+
+    .coach-box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      border: 1px solid #e7ebf2;
+      box-shadow: 0 8px 30px rgba(30, 50, 90, 0.08);
+    }
+
+    .coach-box h2 {
+      margin-bottom: 10px;
+    }
+
+    .coach-box p {
+      color: #687386;
+      margin-bottom: 20px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 130px;
+      padding: 15px;
+      border: 1px solid #d8dfef;
+      border-radius: 12px;
+      resize: vertical;
+      font-size: 16px;
+      outline: none;
+    }
+
+    textarea:focus {
+      border-color: #315efb;
+    }
+
+    button {
+      margin-top: 15px;
       padding: 14px 25px;
+      border: none;
       border-radius: 10px;
-      text-decoration: none;
-      font-weight: 700;
-      margin: 5px;
-    }
-
-    .primary {
       background: #315efb;
       color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
     }
 
-    .primary:hover {
+    button:hover {
       background: #2349d4;
     }
 
-    .secondary {
-      background: white;
-      color: #315efb;
-      border: 1px solid #d8dfef;
+    #answer {
+      margin-top: 25px;
+      padding: 20px;
+      background: #f1f5ff;
+      border-radius: 12px;
+      line-height: 1.6;
+      display: none;
     }
 
     .features {
-      padding: 70px 7%;
+      padding: 50px 7%;
       max-width: 1200px;
       margin: auto;
     }
@@ -144,12 +179,6 @@ AI EXAM COACH-Ahmed Aslam — "index.html"
       border-radius: 18px;
       border: 1px solid #e7ebf2;
       box-shadow: 0 8px 25px rgba(30, 50, 90, 0.06);
-      transition: 0.25s;
-    }
-
-    .card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 15px 35px rgba(30, 50, 90, 0.12);
     }
 
     .icon {
@@ -159,31 +188,11 @@ AI EXAM COACH-Ahmed Aslam — "index.html"
 
     .card h3 {
       margin-bottom: 10px;
-      font-size: 21px;
     }
 
     .card p {
       color: #687386;
       line-height: 1.6;
-    }
-
-    .cta {
-      margin: 20px 7% 70px;
-      padding: 55px 25px;
-      text-align: center;
-      border-radius: 25px;
-      background: #172033;
-      color: white;
-    }
-
-    .cta h2 {
-      font-size: 36px;
-      margin-bottom: 15px;
-    }
-
-    .cta p {
-      color: #c4cada;
-      margin-bottom: 25px;
     }
 
     footer {
@@ -202,115 +211,134 @@ AI EXAM COACH-Ahmed Aslam — "index.html"
       .cards {
         grid-template-columns: 1fr;
       }
-
-      .hero {
-        padding-top: 65px;
-      }
-
-      .hero h1 {
-        font-size: 48px;
-      }
     }
   </style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">🤖 AI EXAM COACH</div>
+<header>
+  <div class="logo">🤖 AI EXAM COACH</div>
 
-    <nav>
-      <a href="#features">Features</a>
-      <a href="#start">Start</a>
-    </nav>
-  </header>
+  <nav>
+    <a href="#coach">AI Coach</a>
+    <a href="#features">Features</a>
+  </nav>
+</header>
 
+<section class="hero">
 
-  <section class="hero">
+  <div class="badge">✨ Your smart study partner</div>
 
-    <div class="badge">✨ Your smart study partner</div>
+  <h1>
+    Study smarter.<br>
+    <span>Score higher.</span>
+  </h1>
 
-    <h1>Study smarter.<br><span>Score higher.</span></h1>
+  <p>
+    Welcome to your personal AI-powered study assistant.
+    Ask questions, revise topics and prepare for your exams.
+  </p>
 
-    <p>
-      AI EXAM COACH helps students prepare for exams with
-      personalized practice, smart revision and instant guidance.
-    </p>
+  <div class="student-name">
+    👋 Welcome, Ahmed Aslam!
+  </div>
 
-    <div class="buttons">
-      <a href="#start" class="btn primary">Start Studying →</a>
-      <a href="#features" class="btn secondary">Explore Features</a>
-    </div>
+</section>
 
-  </section>
+<section class="coach" id="coach">
 
+  <div class="coach-box">
 
-  <section class="features" id="features">
-
-    <div class="section-title">
-      <h2>Everything you need to prepare</h2>
-      <p>Simple tools designed to make studying easier.</p>
-    </div>
-
-    <div class="cards">
-
-      <div class="card">
-        <div class="icon">🧠</div>
-        <h3>AI Study Coach</h3>
-        <p>
-          Get personalized study guidance and explanations
-          when you're stuck.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="icon">📝</div>
-        <h3>Practice Questions</h3>
-        <p>
-          Test yourself with questions and build confidence
-          before exam day.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="icon">📊</div>
-        <h3>Track Your Progress</h3>
-        <p>
-          See what you're improving at and discover topics
-          that need more practice.
-        </p>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <section class="cta" id="start">
-
-    <h2>Ready to start studying?</h2>
+    <h2>🧠 Ask AI Exam Coach</h2>
 
     <p>
-      Your next exam could be your best one yet.
+      Ask a study question and your AI coach will help you understand it.
     </p>
 
-    <a href="#" class="btn primary" onclick="startCoach()">
-      Start AI Exam Coach 🚀
-    </a>
+    <textarea
+      id="question"
+      placeholder="Example: Explain photosynthesis in simple words..."
+    ></textarea>
 
-  </section>
+    <button onclick="askCoach()">
+      Ask AI 🚀
+    </button>
 
+    <div id="answer">
+      Your AI answer will appear here.
+    </div>
 
-  <footer>
-    © 2026 AI EXAM COACH · Built for students
-  </footer>
+  </div>
 
+</section>
 
-  <script>
-    function startCoach() {
-      alert("Welcome to AI EXAM COACH-Ahmed Aslam! 🚀 Your study journey starts here.");
-    }
-  </script>
+<section class="features" id="features">
+
+  <div class="section-title">
+    <h2>Everything you need to prepare</h2>
+    <p>Simple tools designed to make studying easier.</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>AI Study Coach</h3>
+      <p>
+        Get explanations and study guidance when you're stuck.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📝</div>
+      <h3>Practice Questions</h3>
+      <p>
+        Test yourself and build confidence before exam day.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📊</div>
+      <h3>Track Progress</h3>
+      <p>
+        Discover which topics need more practice.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 AI EXAM COACH · Created for students · Ahmed Aslam
+</footer>
+
+<script>
+
+function askCoach() {
+
+  const question = document.getElementById("question").value;
+  const answer = document.getElementById("answer");
+
+  if (question.trim() === "") {
+    answer.style.display = "block";
+    answer.innerText = "Please type a question first. 😊";
+    return;
+  }
+
+  answer.style.display = "block";
+
+  answer.innerHTML =
+    "<strong>AI Exam Coach:</strong><br><br>" +
+    "Your AI connection isn't activated yet. 🚀<br>" +
+    "We're going to connect the real AI next!";
+
+}
+
+</script>
 
 </body>
 </html>
+     
+   
