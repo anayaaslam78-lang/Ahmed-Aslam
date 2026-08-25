@@ -1,10 +1,316 @@
+AI EXAM COACH — "index.html"
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AI EXAM COACH</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f9fc;
+      color: #172033;
+    }
+
+    header {
+      background: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e8ecf3;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      color: #315efb;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #4c5568;
+      margin-left: 25px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #315efb;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 90px 20px 70px;
+      background: linear-gradient(135deg, #eef3ff, #ffffff);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e3eaff;
+      color: #315efb;
+      padding: 8px 15px;
+      border-radius: 30px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: #315efb;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #626d80;
+      font-size: 19px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      margin: 5px;
+    }
+
+    .primary {
+      background: #315efb;
+      color: white;
+    }
+
+    .primary:hover {
+      background: #2349d4;
+    }
+
+    .secondary {
+      background: white;
+      color: #315efb;
+      border: 1px solid #d8dfef;
+    }
+
+    .features {
+      padding: 70px 7%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #6b7485;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      border: 1px solid #e7ebf2;
+      box-shadow: 0 8px 25px rgba(30, 50, 90, 0.06);
+      transition: 0.25s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(30, 50, 90, 0.12);
+    }
+
+    .icon {
+      font-size: 34px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 21px;
+    }
+
+    .card p {
+      color: #687386;
+      line-height: 1.6;
+    }
+
+    .cta {
+      margin: 20px 7% 70px;
+      padding: 55px 25px;
+      text-align: center;
+      border-radius: 25px;
+      background: #172033;
+      color: white;
+    }
+
+    .cta h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: #c4cada;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: white;
+      color: #7a8495;
+      border-top: 1px solid #e8ecf3;
+    }
+
+    @media (max-width: 750px) {
+      nav {
+        display: none;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 65px;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-    <h1>Welcome to My Website!</h1>
-    <p>This is my first website.</p>
+
+  <header>
+    <div class="logo">🤖 AI EXAM COACH</div>
+
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#start">Start</a>
+    </nav>
+  </header>
+
+
+  <section class="hero">
+
+    <div class="badge">✨ Your smart study partner</div>
+
+    <h1>Study smarter.<br><span>Score higher.</span></h1>
+
+    <p>
+      AI EXAM COACH helps students prepare for exams with
+      personalized practice, smart revision and instant guidance.
+    </p>
+
+    <div class="buttons">
+      <a href="#start" class="btn primary">Start Studying →</a>
+      <a href="#features" class="btn secondary">Explore Features</a>
+    </div>
+
+  </section>
+
+
+  <section class="features" id="features">
+
+    <div class="section-title">
+      <h2>Everything you need to prepare</h2>
+      <p>Simple tools designed to make studying easier.</p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">🧠</div>
+        <h3>AI Study Coach</h3>
+        <p>
+          Get personalized study guidance and explanations
+          when you're stuck.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📝</div>
+        <h3>Practice Questions</h3>
+        <p>
+          Test yourself with questions and build confidence
+          before exam day.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Track Your Progress</h3>
+        <p>
+          See what you're improving at and discover topics
+          that need more practice.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="cta" id="start">
+
+    <h2>Ready to start studying?</h2>
+
+    <p>
+      Your next exam could be your best one yet.
+    </p>
+
+    <a href="#" class="btn primary" onclick="startCoach()">
+      Start AI Exam Coach 🚀
+    </a>
+
+  </section>
+
+
+  <footer>
+    © 2026 AI EXAM COACH · Built for students
+  </footer>
+
+
+  <script>
+    function startCoach() {
+      alert("Welcome to AI EXAM COACH! 🚀 Your study journey starts here.");
+    }
+  </script>
+
 </body>
 </html>
